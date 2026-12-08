@@ -1,0 +1,16 @@
+/* Scoped width rules survive theme defaults and locale class changes. */
+.woocommerce-checkout .woocommerce-billing-fields__field-wrapper:has(> .wcfep-layout-field),
+.woocommerce-checkout .woocommerce-shipping-fields__field-wrapper:has(> .wcfep-layout-field),
+.woocommerce-checkout .woocommerce-additional-fields__field-wrapper:has(> .wcfep-layout-field) {display:flex;flex-wrap:wrap;gap:0 16px;align-items:flex-start;}
+.woocommerce form .form-row.wcfep-layout-field {float:none!important;clear:none!important;box-sizing:border-box;margin-inline:0!important;min-width:0;}
+.woocommerce form .form-row.wcfep-width-half {width:calc(50% - 8px)!important;flex:0 0 calc(50% - 8px)!important;}
+.woocommerce form .form-row.wcfep-width-full {width:100%!important;flex:0 0 100%!important;}
+.wcfep-custom-fields-layout {box-sizing:border-box;display:flex;flex-wrap:wrap;gap:0 16px;width:100%;flex-basis:100%;align-items:flex-start;}
+.wcfep-custom-fields-layout > .wcfep-field-wrapper {box-sizing:border-box;margin-inline:0;min-width:0;display:block;}
+.wcfep-custom-fields-layout > .wcfep-field-first,.wcfep-custom-fields-layout > .wcfep-field-last {width:calc(50% - 8px);flex:0 0 calc(50% - 8px);}
+.wcfep-custom-fields-layout > .wcfep-field-wide {width:100%;flex:0 0 100%;}
+@media(max-width:600px){
+ .woocommerce form .form-row.wcfep-width-half,.wcfep-custom-fields-layout > .wcfep-field-first,.wcfep-custom-fields-layout > .wcfep-field-last {width:100%!important;flex-basis:100%!important;}
+}
+
+.wcfep-product-fields-container, .wcfep-product-description {width:100%;flex-basis:100%;box-sizing:border-box;}

@@ -1,0 +1,765 @@
+/**
+ * WooCommerce Blocks Checkout - Frontend Styles
+ * 
+ * @package WCFEP
+ */
+
+/* ========================================
+   Field Wrapper Base
+   ======================================== */
+.wcfep-field-wrapper {
+	margin-bottom: 20px;
+	box-sizing: border-box;
+}
+
+/* ========================================
+   Field Width Classes
+   ======================================== */
+.wcfep-field-wide {
+	width: 100%;
+	display: block;
+}
+
+.wcfep-field-first {
+	width: 48%;
+	display: inline-block;
+	vertical-align: top;
+	margin-right: 4%;
+}
+
+.wcfep-field-last {
+	width: 48%;
+	display: inline-block;
+	vertical-align: top;
+}
+
+/* Responsive: Stack fields on mobile */
+@media (max-width: 600px) {
+	.wcfep-field-first,
+	.wcfep-field-last {
+		width: 100%;
+		display: block;
+		margin-right: 0;
+	}
+}
+
+.wcfep-field-label {
+	display: block;
+	font-size: 15px;
+	font-weight: 500;
+	line-height: 1.5;
+	margin-bottom: 10px;
+	color: #374151;
+	letter-spacing: -0.01em;
+}
+
+.wcfep-required {
+	color: #cc1818;
+	font-weight: 700;
+	margin-left: 4px;
+}
+
+.wcfep-input {
+	width: 100%;
+	padding: 12px 16px;
+	font-size: 14px;
+	line-height: 1.5;
+	border: 1px solid #949494;
+	border-radius: 4px;
+	background-color: #fff;
+	box-sizing: border-box;
+	transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.wcfep-input:focus {
+	border-color: #007cba;
+	box-shadow: 0 0 0 1px #007cba;
+	outline: none;
+}
+
+/* ========================================
+   File Upload Field Styles - PROFESSIONAL
+   Default: Gray Theme
+   ======================================== */
+.wcfep-file-upload-wrapper {
+	display: block;
+	background: #ffffff;
+	border: 2px dashed #d1d5db;
+	border-radius: 12px;
+	padding: 0;
+	transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+	position: relative;
+	overflow: hidden;
+}
+
+.wcfep-file-upload-wrapper::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: linear-gradient(135deg, rgba(107, 114, 128, 0.02) 0%, rgba(75, 85, 99, 0.02) 100%);
+	opacity: 0;
+	transition: opacity 0.3s ease;
+	pointer-events: none;
+}
+
+.wcfep-file-upload-wrapper:hover {
+	border-color: #6b7280;
+	box-shadow: 0 4px 12px rgba(107, 114, 128, 0.15);
+}
+
+.wcfep-file-upload-wrapper:hover::before {
+	opacity: 1;
+}
+
+.wcfep-file-upload-wrapper.has-file {
+	border-style: solid;
+	border-color: #22c55e;
+	background: linear-gradient(135deg, rgba(34, 197, 94, 0.03) 0%, rgba(16, 185, 129, 0.03) 100%);
+}
+
+.wcfep-file-upload-wrapper.has-error {
+	border-color: #ef4444;
+	background: linear-gradient(135deg, rgba(239, 68, 68, 0.03) 0%, rgba(220, 38, 38, 0.03) 100%);
+}
+
+.wcfep-file-upload-wrapper.uploading {
+	border-color: #6b7280;
+	border-style: solid;
+}
+
+/* Upload Area - Compact Horizontal Style */
+.wcfep-upload-area {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: flex-start;
+	padding: 20px 24px;
+	gap: 20px;
+	position: relative;
+}
+
+/* Upload Icon Container - Default Gray */
+.wcfep-upload-area::before {
+	content: "\f317";
+	font-family: dashicons;
+	font-size: 24px;
+	color: #6b7280;
+	width: 52px;
+	height: 52px;
+	min-width: 52px;
+	background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+	border-radius: 12px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+}
+
+/* Remove the separate icon pseudo-element */
+.wcfep-upload-area::after {
+	display: none;
+}
+
+/* Upload Content Wrapper */
+.wcfep-upload-content {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	flex: 1;
+}
+
+/* Upload Button - Default Gray */
+.wcfep-upload-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	padding: 12px 24px;
+	background: linear-gradient(135deg, #6b7280 0%, #4b5563 100%);
+	color: #fff !important;
+	text-decoration: none !important;
+	border: none;
+	border-radius: 8px;
+	cursor: pointer;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 1.4;
+	transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+	box-shadow: 0 4px 12px rgba(107, 114, 128, 0.3);
+	position: relative;
+	overflow: hidden;
+	width: fit-content;
+}
+
+.wcfep-upload-btn::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: -100%;
+	width: 100%;
+	height: 100%;
+	background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+	transition: left 0.5s ease;
+}
+
+.wcfep-upload-btn:hover {
+	background: linear-gradient(135deg, #4b5563 0%, #374151 100%);
+	color: #fff !important;
+	box-shadow: 0 6px 16px rgba(107, 114, 128, 0.4);
+	transform: translateY(-1px);
+}
+
+.wcfep-upload-btn:hover::before {
+	left: 100%;
+}
+
+.wcfep-upload-btn:active {
+	transform: translateY(0);
+	box-shadow: 0 2px 8px rgba(107, 114, 128, 0.3);
+}
+
+.wcfep-upload-btn .dashicons {
+	font-size: 18px;
+	width: 18px;
+	height: 18px;
+	margin: 0;
+}
+
+/* Upload Info - Inline */
+.wcfep-upload-info {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	font-size: 12px;
+	color: #64748b;
+	line-height: 1.4;
+	padding: 0;
+	background: none;
+	border: none;
+	border-radius: 0;
+}
+
+.wcfep-upload-info::before {
+	content: "\f348";
+	font-family: dashicons;
+	font-size: 14px;
+	color: #94a3b8;
+}
+
+/* ========================================
+   Color Variants - Purple
+   ======================================== */
+.wcfep-file-upload-wrapper.wcfep-color-purple:hover {
+	border-color: #6366f1;
+	box-shadow: 0 4px 12px rgba(99, 102, 241, 0.15);
+}
+
+.wcfep-file-upload-wrapper.wcfep-color-purple .wcfep-upload-area::before {
+	color: #6366f1;
+	background: linear-gradient(135deg, #eef2ff 0%, #e0e7ff 100%);
+}
+
+.wcfep-file-upload-wrapper.wcfep-color-purple .wcfep-upload-btn {
+	background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+	box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+}
+
+.wcfep-file-upload-wrapper.wcfep-color-purple .wcfep-upload-btn:hover {
+	background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+	box-shadow: 0 6px 16px rgba(99, 102, 241, 0.4);
+}
+
+.wcfep-file-upload-wrapper.wcfep-color-purple.uploading {
+	border-color: #6366f1;
+}
+
+/* ========================================
+   Color Variants - Blue
+   ======================================== */
+.wcfep-file-upload-wrapper.wcfep-color-blue:hover {
+	border-color: #3b82f6;
+	box-shadow: 0 4px 12px rgba(59, 130, 246, 0.15);
+}
+
+.wcfep-file-upload-wrapper.wcfep-color-blue .wcfep-upload-area::before {
+	color: #3b82f6;
+	background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+}
+
+.wcfep-file-upload-wrapper.wcfep-color-blue .wcfep-upload-btn {
+	background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+	box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+.wcfep-file-upload-wrapper.wcfep-color-blue .wcfep-upload-btn:hover {
+	background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+	box-shadow: 0 6px 16px rgba(59, 130, 246, 0.4);
+}
+
+.wcfep-file-upload-wrapper.wcfep-color-blue.uploading {
+	border-color: #3b82f6;
+}
+
+/* ========================================
+   Color Variants - Green
+   ======================================== */
+.wcfep-file-upload-wrapper.wcfep-color-green:hover {
+	border-color: #22c55e;
+	box-shadow: 0 4px 12px rgba(34, 197, 94, 0.15);
+}
+
+.wcfep-file-upload-wrapper.wcfep-color-green .wcfep-upload-area::before {
+	color: #22c55e;
+	background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+}
+
+.wcfep-file-upload-wrapper.wcfep-color-green .wcfep-upload-btn {
+	background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+	box-shadow: 0 4px 12px rgba(34, 197, 94, 0.3);
+}
+
+.wcfep-file-upload-wrapper.wcfep-color-green .wcfep-upload-btn:hover {
+	background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+	box-shadow: 0 6px 16px rgba(34, 197, 94, 0.4);
+}
+
+.wcfep-file-upload-wrapper.wcfep-color-green.uploading {
+	border-color: #22c55e;
+}
+
+/* ========================================
+   Color Variants - Red
+   ======================================== */
+.wcfep-file-upload-wrapper.wcfep-color-red:hover {
+	border-color: #ef4444;
+	box-shadow: 0 4px 12px rgba(239, 68, 68, 0.15);
+}
+
+.wcfep-file-upload-wrapper.wcfep-color-red .wcfep-upload-area::before {
+	color: #ef4444;
+	background: linear-gradient(135deg, #fef2f2 0%, #fee2e2 100%);
+}
+
+.wcfep-file-upload-wrapper.wcfep-color-red .wcfep-upload-btn {
+	background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+	box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3);
+}
+
+.wcfep-file-upload-wrapper.wcfep-color-red .wcfep-upload-btn:hover {
+	background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+	box-shadow: 0 6px 16px rgba(239, 68, 68, 0.4);
+}
+
+.wcfep-file-upload-wrapper.wcfep-color-red.uploading {
+	border-color: #ef4444;
+}
+
+/* Upload Progress - Modern Style (Gray Default) */
+.wcfep-upload-progress {
+	padding: 20px 24px;
+	background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+	border-top: 1px solid #d1d5db;
+}
+
+.wcfep-progress-bar {
+	width: 100%;
+	height: 8px;
+	background: rgba(255, 255, 255, 0.8);
+	border-radius: 100px;
+	overflow: hidden;
+	box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.wcfep-progress-fill {
+	height: 100%;
+	background: linear-gradient(90deg, #6b7280 0%, #4b5563 50%, #6b7280 100%);
+	background-size: 200% 100%;
+	animation: wcfep-progress-shimmer 1.5s linear infinite;
+	transition: width 0.3s ease;
+	width: 0;
+	border-radius: 100px;
+}
+
+/* Progress bar color variants */
+.wcfep-file-upload-wrapper.wcfep-color-purple .wcfep-upload-progress {
+	background: linear-gradient(135deg, #eef2ff 0%, #e0e7ff 100%);
+	border-top-color: #c7d2fe;
+}
+
+.wcfep-file-upload-wrapper.wcfep-color-purple .wcfep-progress-fill {
+	background: linear-gradient(90deg, #6366f1 0%, #8b5cf6 50%, #6366f1 100%);
+	background-size: 200% 100%;
+}
+
+.wcfep-file-upload-wrapper.wcfep-color-blue .wcfep-upload-progress {
+	background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+	border-top-color: #bfdbfe;
+}
+
+.wcfep-file-upload-wrapper.wcfep-color-blue .wcfep-progress-fill {
+	background: linear-gradient(90deg, #3b82f6 0%, #2563eb 50%, #3b82f6 100%);
+	background-size: 200% 100%;
+}
+
+.wcfep-file-upload-wrapper.wcfep-color-green .wcfep-upload-progress {
+	background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+	border-top-color: #bbf7d0;
+}
+
+.wcfep-file-upload-wrapper.wcfep-color-green .wcfep-progress-fill {
+	background: linear-gradient(90deg, #22c55e 0%, #16a34a 50%, #22c55e 100%);
+	background-size: 200% 100%;
+}
+
+.wcfep-file-upload-wrapper.wcfep-color-red .wcfep-upload-progress {
+	background: linear-gradient(135deg, #fef2f2 0%, #fee2e2 100%);
+	border-top-color: #fecaca;
+}
+
+.wcfep-file-upload-wrapper.wcfep-color-red .wcfep-progress-fill {
+	background: linear-gradient(90deg, #ef4444 0%, #dc2626 50%, #ef4444 100%);
+	background-size: 200% 100%;
+}
+
+@keyframes wcfep-progress-shimmer {
+	0% { background-position: 200% 0; }
+	100% { background-position: -200% 0; }
+}
+
+.wcfep-progress-text {
+	display: block;
+	font-size: 13px;
+	color: #6b7280;
+	text-align: center;
+	font-weight: 600;
+	margin-top: 10px;
+}
+
+/* Progress text color variants */
+.wcfep-file-upload-wrapper.wcfep-color-purple .wcfep-progress-text {
+	color: #4f46e5;
+}
+
+.wcfep-file-upload-wrapper.wcfep-color-blue .wcfep-progress-text {
+	color: #2563eb;
+}
+
+.wcfep-file-upload-wrapper.wcfep-color-green .wcfep-progress-text {
+	color: #16a34a;
+}
+
+.wcfep-file-upload-wrapper.wcfep-color-red .wcfep-progress-text {
+	color: #dc2626;
+}
+
+/* Files Container - Grid Layout */
+.wcfep-files-container {
+	padding: 16px;
+	background: #f8fafc;
+	border-top: 1px solid #e2e8f0;
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+	gap: 12px;
+}
+
+.wcfep-files-container:empty {
+	display: none;
+}
+
+/* File Preview Card - Modern Design */
+.wcfep-file-preview {
+	position: relative;
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 14px 16px;
+	background: #ffffff;
+	border: 1px solid #e2e8f0;
+	border-radius: 10px;
+	transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.wcfep-file-preview:hover {
+	border-color: #6366f1;
+	box-shadow: 0 4px 12px rgba(99, 102, 241, 0.15);
+	transform: translateY(-2px);
+}
+
+.wcfep-file-info {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	flex: 1;
+	min-width: 0;
+}
+
+.wcfep-file-info .dashicons {
+	font-size: 24px;
+	width: 40px;
+	height: 40px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: linear-gradient(135deg, #eef2ff 0%, #e0e7ff 100%);
+	color: #6366f1;
+	border-radius: 10px;
+	flex-shrink: 0;
+}
+
+.wcfep-file-details {
+	flex: 1;
+	min-width: 0;
+}
+
+.wcfep-file-name {
+	font-size: 14px;
+	font-weight: 600;
+	color: #1e293b;
+	line-height: 1.4;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	margin-bottom: 2px;
+}
+
+.wcfep-file-size {
+	font-size: 12px;
+	color: #64748b;
+	display: block;
+}
+
+/* Remove Button - Modern Style */
+.wcfep-remove-file {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 28px;
+	height: 28px;
+	min-width: 28px;
+	min-height: 28px;
+	flex-shrink: 0;
+	background: #fef2f2;
+	color: #ef4444;
+	border: 1px solid #fecaca;
+	border-radius: 8px;
+	cursor: pointer;
+	padding: 0;
+	margin: 0;
+	transition: all 0.2s ease;
+	line-height: 1;
+}
+
+.wcfep-remove-file:hover {
+	background: #ef4444;
+	color: #fff;
+	border-color: #ef4444;
+	transform: scale(1.1);
+	box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3);
+}
+
+.wcfep-remove-file:active {
+	transform: scale(1);
+}
+
+.wcfep-remove-file .dashicons {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+	line-height: 1;
+	margin: 0;
+}
+
+/* Error Message - Professional Style */
+.wcfep-upload-error {
+	padding: 16px 20px;
+	background: linear-gradient(135deg, #fef2f2 0%, #fee2e2 100%);
+	border-top: 1px solid #fecaca;
+	color: #991b1b;
+	font-size: 14px;
+	line-height: 1.5;
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.wcfep-upload-error::before {
+	content: "\f534";
+	font-family: dashicons;
+	font-size: 22px;
+	flex-shrink: 0;
+	color: #ef4444;
+	width: 36px;
+	height: 36px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: rgba(239, 68, 68, 0.1);
+	border-radius: 50%;
+}
+
+/* Success State File Preview */
+.wcfep-file-preview.uploaded {
+	border-color: #22c55e;
+	background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+}
+
+.wcfep-file-preview.uploaded .wcfep-file-info .dashicons {
+	background: linear-gradient(135deg, #dcfce7 0%, #bbf7d0 100%);
+	color: #22c55e;
+}
+
+/* ========================================
+   Radio & Checkbox Groups
+   ======================================== */
+.wcfep-radio-group,
+.wcfep-checkbox-group {
+	margin-top: 8px;
+}
+
+.wcfep-radio-group > div,
+.wcfep-checkbox-group > div {
+	margin-bottom: 8px;
+	display: flex;
+	align-items: center;
+}
+
+.wcfep-radio-group label,
+.wcfep-checkbox-group label {
+	margin-left: 8px;
+	cursor: pointer;
+	font-weight: 400;
+}
+
+/* ========================================
+   Responsive - File Upload
+   ======================================== */
+@media (max-width: 768px) {
+	.wcfep-upload-area {
+		padding: 16px;
+		gap: 16px;
+	}
+	
+	.wcfep-upload-area::before {
+		width: 44px;
+		height: 44px;
+		min-width: 44px;
+		font-size: 20px;
+		border-radius: 10px;
+	}
+	
+	.wcfep-upload-btn {
+		padding: 10px 18px;
+		font-size: 13px;
+	}
+	
+	.wcfep-upload-info {
+		font-size: 11px;
+	}
+	
+	.wcfep-files-container {
+		grid-template-columns: 1fr;
+		padding: 12px;
+		gap: 10px;
+	}
+	
+	.wcfep-file-preview {
+		padding: 12px 14px;
+	}
+	
+	.wcfep-file-info .dashicons {
+		width: 36px;
+		height: 36px;
+		font-size: 20px;
+	}
+}
+
+@media (max-width: 480px) {
+	.wcfep-file-upload-wrapper {
+		border-radius: 8px;
+	}
+	
+	.wcfep-upload-area {
+		flex-direction: column;
+		padding: 16px 12px;
+		gap: 12px;
+		text-align: center;
+	}
+	
+	.wcfep-upload-area::before {
+		width: 40px;
+		height: 40px;
+		min-width: 40px;
+		font-size: 18px;
+	}
+	
+	.wcfep-upload-btn {
+		padding: 10px 16px;
+		font-size: 13px;
+		width: 100%;
+	}
+	
+	.wcfep-upload-info {
+		justify-content: center;
+	}
+	
+	.wcfep-file-name {
+		font-size: 13px;
+	}
+	
+	.wcfep-file-size {
+		font-size: 11px;
+	}
+}
+
+/* ========================================
+   Product-Specific Fields Container
+   ======================================== */
+.wcfep-product-fields-container {
+	margin-top: 24px;
+	border-radius: 6px;
+	overflow: hidden;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.wcfep-product-fields-title {
+	background: #f7f7f7;
+	padding: 12px 16px;
+	border-bottom: 2px solid #ddd;
+	font-weight: 600;
+	font-size: 15px;
+	color: #1e1e1e;
+}
+
+.wcfep-product-fields-content {
+	background: #ffffff;
+	padding: 16px;
+	border: 1px solid #ddd;
+	border-top: none;
+}
+
+.wcfep-product-description {
+	margin-bottom: 16px;
+	padding: 12px;
+	background: #f0f7ff;
+	border: 1px solid #b3d9ff;
+	border-radius: 4px;
+	font-size: 13px;
+	line-height: 1.6;
+	color: #333;
+}
+
+/* Product fields spacing */
+.wcfep-product-fields-content .wcfep-field-wrapper {
+	margin-top: 12px;
+}
+
+.wcfep-product-fields-content .wcfep-field-wrapper:first-child {
+	margin-top: 0;
+}
+
+/* Retain native country values while honoring the saved presentation. */
+.wcfep-native-country-hidden { display: none !important; }

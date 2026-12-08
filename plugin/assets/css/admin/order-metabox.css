@@ -1,0 +1,69 @@
+/**
+ * Order screen custom-field box.
+ *
+ * @package WCFEP_Lite
+ */
+
+.wcfep-order-meta-box {
+	margin: -6px -12px -12px;
+}
+
+.wcfep-order-meta-box table {
+	margin: 0;
+	border: none;
+}
+
+.wcfep-order-meta-box th {
+	background: #f9f9f9;
+	font-weight: 600;
+	padding: 12px;
+}
+
+.wcfep-order-meta-box td {
+	padding: 12px;
+	vertical-align: top;
+}
+
+.wcfep-file-display {
+	display: inline-block;
+}
+
+.wcfep-file-display .dashicons {
+	vertical-align: middle;
+	color: #2271b1;
+}
+
+.wcfep-file-name {
+	font-weight: 600;
+	color: #2271b1;
+}
+
+.wcfep-file-meta {
+	color: #646970;
+	font-size: 12px;
+}
+
+.wcfep-download-btn {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+}
+
+.wcfep-download-btn .dashicons {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+}
+
+.wcfep-file-error {
+	color: #d63638;
+}
+
+.wcfep-file-error .dashicons {
+	vertical-align: middle;
+}
+
+.wcfep-no-file {
+	color: #646970;
+	font-style: italic;
+}

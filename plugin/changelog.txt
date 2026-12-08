@@ -1,0 +1,77 @@
+= 1.4.5 - 2026-12-02 =
+
+* Improved - National ID fields from the full edition are excluded from automatic field persistence; existing saved configurations remain intact.
+
+= 1.4.4 - 2026-12-01 =
+
+* Fixed - Saved field requirements and order remain consistent after country changes and checkout refreshes.
+* Fixed - Disabled country controls retain the country needed for shipping and tax calculations.
+* Fixed - Billing and shipping keep their own labels, placeholders and optional phone settings.
+
+= 1.4.2 - 2026-11-29 =
+* Escaped required-address field notices and added translation guidance for field labels.
+
+= 1.4.1 - 2026-11-29 =
+* Improved narrow-screen navigation, field action buttons and long-label handling in the editor.
+* Fixed the setup guide icon contrast, sidebar alignment and long field keys in editor headers.
+* Made field action buttons accessible by keyboard with descriptive labels.
+
+= 1.4.0 - 2026-11-28 =
+* Fixed native billing country and delivery address handling with customized checkout fields.
+* Fixed Checkout Block custom answers being omitted from orders and order details.
+* Preserved saved answers during partial Checkout Block edits and deferred required-field checks until submission.
+* Prevented custom labels from overwriting the customer's native address information.
+* Preserved existing full-edition field settings when saving the free edition.
+* Kept zero and multiple-choice answers visible, and prevented repeated menu icon updates from slowing the dashboard.
+
+= 1.3.1 - 2026-11-28 =
+* Fixed drag resizing in RTL and LTR, including expanding a field from the second column.
+* Width now snaps to half/full before layout persistence, with horizontal-only handles.
+
+= 1.3.0 - 2026-11-28 =
+* Added an explicit full-width / half-width field selector and fixed drag resizing.
+* Fixed saved widths on classic and block checkout, including native address fields.
+* Fixed mobile field stacking and updated the settings screen with the Lumo sidebar and save bar.
+* Fixed the header save action for general settings and preserved the Full Edition information tab.
+* Updated the Blocks filter API and hid editor templates until the form builder is ready.
+
+= Changelog =
+
+All notable changes to Lumo Checkout Form Builder Lite are documented in this file.
+
+= 1.2.3 - 2026-09-28 =
+
+* Improved - The Full Edition tab shows each extra tool as its own checkout scene: a product question, a file on the order, extra field types, and a field that appears only when the answer needs it.
+
+= 1.2.2 - 2026-09-28 =
+
+* Fixed - General Settings and the other section tabs open again in the field builder.
+
+= 1.2.1 - 2026-09-26 =
+
+* Fixed - This free edition only includes the field tools it provides. File upload, extra field types, product fields and conditional rules are not in this plugin.
+* Fixed - Field settings are cleaned before they are saved, and checkout values are cleaned before they are stored.
+
+= 1.2.0 - 2026-09-22 =
+
+* Changed - The plugin is now Lumo Checkout Form Builder Lite.
+* Fixed - This free edition no longer lists field types it does not include, and it does not ask for a license key.
+
+= 1.1.4 - 2026-09-22 =
+
+* Improved - The Full Edition tab shows a side-by-side checkout, so the extra tools are easy to see.
+
+= 1.1.3 - 2026-09-22 =
+
+* Added - Full Edition tab explains product fields, file upload, extra field types and conditional rules.
+
+= 1.1.1 - 2026-09-22 =
+
+* Improved - Turning a field off in the editor now hides that default field on the checkout block as well as classic checkout. Country stays on the block, because WooCommerce needs it to load the address form.
+
+= 1.0.0 - 2026-09-22 =
+
+* Added - Drag and drop editor for billing, shipping and additional checkout fields.
+* Added - Text, email, phone, textarea, select, checkbox and radio fields.
+* Added - Custom field values on the order screen and in WooCommerce emails.
+* Added - Classic checkout and checkout block support.

@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "plugin": "lumo-checkout-form-builder-lite",
-  "version": "1.4.5",
-  "distribution_url": "https://downloads.wordpress.org/plugin/lumo-checkout-form-builder-lite.1.4.5.zip",
-  "distribution_sha256": "4945767198d035e58b3f30ffde865dbe4e8d4e5552028f383e0946b2ab60bbc0",
+  "version": "1.4.6",
+  "distribution_url": "https://downloads.wordpress.org/plugin/lumo-checkout-form-builder-lite.1.4.6.zip",
+  "distribution_sha256": "dcc26016826b25c7a4edd0d3f3017e4547a374dbcbcda00dd77f42adf1446afe",
   "source_directory": "plugin",
   "runtime_files": {
     "assets/css/admin/full-edition.css": "f5bc13d11eb11abb1d952b4738b02abf0f7f50428182e98d0d8c885e581fce0b",
@@ -32,7 +32,7 @@
     "assets/js/vendor/vue.min.js": "9174c425c445377df4562ad9165ea08fdf9433a808296d7de5f619791df10e17",
     "assets/lib/vue-grid-layout.min.js": "e63402fc3605a7d796be24be6dd514c4c39a995d24b83e7e0344993993bfaa3e",
     "assets/lib/vue.min.js": "9174c425c445377df4562ad9165ea08fdf9433a808296d7de5f619791df10e17",
-    "changelog.txt": "6b7cd1c2da5b56eb08a493534c890a8101513b9f4bddd461e6890ccfc722dcc2",
+    "changelog.txt": "72af601431c83c40a5cc9e65d3f1cd61abd012f45f25c114e7a878766b25a259",
     "includes/Admin/Controllers/index.php": "46fb02f82b4286d4d4563d5d43e5fa425ce8ada32d5851d806dc75698366faf3",
     "includes/Admin/Controllers/SettingsController.php": "7b645fd067527f2b59f9136470739aa71e30a4dda77b5b632c7c01f5c3cdee15",
     "includes/Admin/index.php": "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
@@ -45,7 +45,7 @@
     "includes/Core/index.php": "46fb02f82b4286d4d4563d5d43e5fa425ce8ada32d5851d806dc75698366faf3",
     "includes/Core/Loader.php": "6c5329b5f90262a7fea4e8d6903fa7f176af0ed4f1c91179788486903af3f204",
     "includes/Core/Plugin.php": "954c457e628a8314dbc03da73752c6d279651c121df1b4db0e7a75448ea40064",
-    "includes/Frontend/CheckoutFields.php": "cd08a1ea3e3c33f320c2bcdc9f22abc02ff6c3e0a0b3e03285302924f209530c",
+    "includes/Frontend/CheckoutFields.php": "d48c390f952c1e64d311927a5ac657dba8d96f7396c1415011151dcfd0522370",
     "includes/Frontend/EmailIntegration.php": "393fa5888873f914f69137108fff7234430bfcfe92165c4db0b2ec6c9de91096",
     "includes/Frontend/index.php": "46fb02f82b4286d4d4563d5d43e5fa425ce8ada32d5851d806dc75698366faf3",
     "includes/index.php": "46fb02f82b4286d4d4563d5d43e5fa425ce8ada32d5851d806dc75698366faf3",
@@ -60,13 +60,14 @@
     "includes/Utils/index.php": "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
     "index.php": "46fb02f82b4286d4d4563d5d43e5fa425ce8ada32d5851d806dc75698366faf3",
     "languages/index.php": "6a5df40ed379471015071d0d3c8f5c56415e5cc266218e9c1e6d1eb92f2134a7",
-    "lumo-checkout-form-builder-lite.php": "96d16f174f9705bc2a6ffb70b0145e795a2ba9f945db23d09e9b2d7f57de7414",
-    "readme.txt": "296d67660a4bded2ee415bd76d458ac0edbd8184ba0b043d1e25c7c59457311e",
+    "lumo-checkout-form-builder-lite.php": "0eb9311f61e6611a71e6b5b5517764df2f2fa5c4426709928107100d5a1ec34a",
+    "readme.txt": "e345ac062d854a56b68f991866e35c298a237f63f297b00e1b49cf2644cc747a",
     "templates/admin/form-builder.php": "7c360c3e4069b8c227302de7940291217683b242eeb582cdbe1fa24ad6917afa",
     "templates/admin/index.php": "46fb02f82b4286d4d4563d5d43e5fa425ce8ada32d5851d806dc75698366faf3",
     "templates/admin/welcome.php": "f890e77785c01714700bc76f63cdf4fdd48999979793412eabbd249858231973",
     "templates/index.php": "46fb02f82b4286d4d4563d5d43e5fa425ce8ada32d5851d806dc75698366faf3"
   },
   "runtime_modified": false,
-  "license": "GPL-2.0-or-later"
+  "license": "GPL-2.0-or-later",
+  "svn_revision": 3858182
 }

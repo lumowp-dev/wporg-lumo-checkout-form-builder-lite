@@ -107,11 +107,19 @@ class CheckoutFields {
 				);
 
 				$native = $native_fields[ $wc_section ][ $field_key ] ?? array();
-				if ( in_array( $native['type'] ?? '', array( 'country', 'state' ), true ) ) {
-					$field_type = $native['type'];
+				$native_type = is_string( $native['type'] ?? null ) ? $native['type'] : '';
+				$owned_types = array_merge( \WCFEP_Lite\Core\Features::basic_type_slugs(), array( 'file', 'multiselect', 'checkboxes', 'number', 'date', 'time', 'password', 'hidden', 'national_id' ) );
+				$provider_type = '' !== $native_type && ! in_array( $native_type, $owned_types, true )
+					&& false !== has_filter( 'woocommerce_form_field_' . $native_type );
+				// Registered provider controls must retain their data and rendering contract.
+				if ( in_array( $native_type, array( 'country', 'state' ), true ) || $provider_type ) {
+					$field_type = $native_type;
 					$wc_field['type'] = $field_type;
 					unset( $wc_field['default'] );
 				}
+				// Replace native sizing while keeping address refresh and provider selectors.
+				$native_classes = array_diff( (array) ( $native['class'] ?? array() ), array( 'form-row-first', 'form-row-last', 'form-row-wide' ) );
+				$wc_field['class'] = array_values( array_unique( array_merge( $native_classes, $wc_field['class'] ) ) );
 				$wc_field = array_replace( $native, $wc_field );
 
 				$priority += 10; // Increment priority for next field.

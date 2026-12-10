@@ -1,3 +1,7 @@
+= 1.4.6 - 2026-12-10 =
+
+* Fixed - Preserved shipping-provider city selectors and address refresh behavior when editing checkout fields.
+
 = 1.4.5 - 2026-12-02 =
 
 * Improved - National ID fields from the full edition are excluded from automatic field persistence; existing saved configurations remain intact.

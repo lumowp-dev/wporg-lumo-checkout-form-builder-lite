@@ -4,7 +4,7 @@ Tags: woocommerce, checkout, checkout fields, billing, shipping
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.4.5
+Stable tag: 1.4.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 WC requires at least: 8.0
@@ -103,6 +103,11 @@ No. Both editions store the checkout fields in the same place. Deactivate this f
 5. Full edition: file upload at checkout, and fields that appear only for a selected product.
 
 == Changelog ==
+
+= 1.4.6 =
+
+* Fixed - Preserved shipping-provider city selectors and address refresh behavior when editing checkout fields.
+
 
 = 1.4.5 =
 * National ID fields from the full edition are excluded from automatic field persistence; existing saved configurations remain intact.

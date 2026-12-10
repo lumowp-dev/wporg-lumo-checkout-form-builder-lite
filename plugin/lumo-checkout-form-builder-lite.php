@@ -3,7 +3,7 @@
  * Plugin Name: Checkout Field Editor (Checkout Manager) for WooCommerce - Lumo Lite
  * Plugin URI: https://lumowp.com/
  * Description: Edit WooCommerce checkout fields with a drag and drop builder. Billing, shipping and additional fields, plus the basic field types.
- * Version: 1.4.5
+ * Version: 1.4.6
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * Author: Lumo WP Group
@@ -65,7 +65,7 @@ if ( wcfep_lite_full_edition_active() ) {
 	return;
 }
 
-define( 'WCFEP_LITE_VERSION', '1.4.5' );
+define( 'WCFEP_LITE_VERSION', '1.4.6' );
 define( 'WCFEP_LITE_FILE', __FILE__ );
 define( 'WCFEP_LITE_PATH', plugin_dir_path( __FILE__ ) );
 define( 'WCFEP_LITE_URL', plugins_url( '/', __FILE__ ) );
